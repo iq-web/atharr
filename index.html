@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أثر | صالون حلاقة رجالي</title>
+<meta name="description" content="أثر: صالون حلاقة رجالي. اختر حلاقك وموعدك واحجز عبر واتساب، مع دورة حلاقة معتمدة.">
+<meta name="theme-color" content="#3B2A20">
+<meta property="og:title" content="أثر | حلاقة تترك أثرًا">
+<meta property="og:image" content="assets/salon.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/athar.css">
+</head>
+<body class="is-loading">
+
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6.5" r="2.6"/><circle cx="6" cy="17.5" r="2.6"/><path d="M8.2 8 20 18M8.2 16 20 6"/></symbol>
+  <symbol id="i-razor" viewBox="0 0 24 24"><path d="M3 15.5 14.5 4l3.5 3.5L6.5 19H3z"/><path d="M12 6.5 15.5 10M17 12.5l4 4M19 20l2-2"/></symbol>
+  <symbol id="i-comb" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="6" rx="1.5"/><path d="M6 12v6M9 12v6M12 12v6M15 12v6M18 12v6"/></symbol>
+  <symbol id="i-kid" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/><path d="M9 4.6c1.2-1.4 4.8-1.4 6 0"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3c3.6 4.2 6 7.2 6 10.4A6 6 0 0 1 6 13.4C6 10.2 8.4 7.2 12 3Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 1 3.3 6.5L3.5 20l1.2-3.7A8 8 0 0 1 4 12Z"/><path d="M8.8 10.2c.4 2.2 2.8 4.4 5 5l1.4-1.3-1.8-1-.9.7c-.9-.4-1.9-1.4-2.3-2.3l.7-.9-1-1.8-1.1 1.6Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></symbol>
+  <symbol id="i-cert" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 9h8M8 12h5"/><path d="m9 16-1 5 4-2 4 2-1-5"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M12 9v11M3.5 13h17M12 9c-1-4-5-4-5-1.5S10 9 12 9Zm0 0c1-4 5-4 5-1.5S14 9 12 9Z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3.5 8 4.5 4 4-7 4 7 4.5-4-1.5 11h-14Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r=".7"/></symbol>
+</svg>
+
+
+
+<!-- ============ INTRO: the logo is drawn, filled, then the curtain lifts ============ -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__inner">
+    <svg class="intro__logo" viewBox="0 64 630 516"></svg>
+    <p class="intro__tag" id="introTag" data-i18n="intro.tag">حلاقة تترك أثرًا</p>
+  </div>
+  <i class="intro__progress"><i id="introBar"></i></i>
+  <button class="intro__skip" id="introSkip" type="button" data-i18n="intro.skip">تخطّي</button>
+</div>
+
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" aria-label="أثر" data-i18n-aria="nav.home"><span id="navMark"></span></a>
+  <nav class="nav__links glass" aria-label="التنقل">
+    <a href="#services" data-i18n="nav.services">الخدمات</a>
+    <a href="#barbers" data-i18n="nav.barbers">الحلاقون</a>
+    <a href="#course" data-i18n="nav.course">الدورة</a>
+    <i class="nav__ind"></i>
+  </nav>
+  <div class="nav__end">
+    <div class="lang nav__lang" role="group" aria-label="اللغة" data-i18n-aria="nav.lang"></div>
+    <button class="btn btn--sm nav__cta" data-open-booking type="button"><span data-i18n="bookNow">احجز الآن</span></button>
+  </div>
+  <button class="nav__burger" id="burger" type="button" aria-label="القائمة" data-i18n-aria="nav.menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="menu" id="menu" aria-hidden="true" data-lenis-prevent>
+  <nav>
+    <a href="#services" data-i18n="nav.services">الخدمات</a>
+    <a href="#barbers" data-i18n="nav.barbers">الحلاقون</a>
+    <a href="#course" data-i18n="nav.course">الدورة</a>
+    <a href="#how" data-i18n="nav.how">كيف تحجز</a>
+  </nav>
+  <div class="lang menu__lang" role="group" aria-label="اللغة" data-i18n-aria="nav.lang"></div>
+  <button class="btn btn--light" data-open-booking type="button"><span data-i18n="bookNow">احجز الآن</span></button>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <img class="hero__photo" src="assets/salon.webp" alt="" decoding="async" fetchpriority="high">
+    <i class="hero__shade"></i>
+  </div>
+
+  <div class="hero__copy">
+    <p class="eyebrow" data-hero="in"><i class="dia"></i><span data-i18n="hero.eyebrow">صالون حلاقة رجالي</span></p>
+    <h1 class="hero__title" aria-label="حلاقة تترك أثرًا" data-i18n-aria="hero.aria">
+      <span class="line"><span class="line__in" data-hero="in" data-i18n-html="hero.l1">حلاقة</span></span>
+      <span class="line"><span class="line__in" data-hero="in" data-i18n-html="hero.l2">تترك <em class="calli">أثرًا</em></span></span>
+    </h1>
+    <p class="hero__lead" data-hero="in" data-i18n="hero.lead">دقّة في القص وهدوء في المكان. اختر حلاقك وموعدك، ويوصل حجزك على واتساب بثواني.</p>
+    <div class="hero__cta" data-hero="in">
+      <button class="btn btn--light" data-open-booking type="button"><span data-i18n="hero.cta1">احجز موعدك</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      <a class="btn btn--ghost" href="#services"><span data-i18n="hero.cta2">شوف الخدمات</span></a>
+    </div>
+  </div>
+
+  <div class="hero__stage" id="stage" data-hero="stage">
+    <div class="stage__glow"></div>
+    <div class="logo3d" id="logo3d" aria-hidden="true"></div>
+    <div class="stage__floor"></div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about__grid">
+    <div class="about__text">
+      <p class="eyebrow eyebrow--dark"><i class="dia"></i><span data-i18n="about.eyebrow">عن أثر</span></p>
+      <p class="about__big" id="aboutBig" data-i18n="about.big">الحلاقة عندنا ليست مجرد قصّة. هي تفصيل صغير يبقى على وجهك وفي ثقتك، وأثر لا يزول بعد ما تغادر الكرسي.</p>
+      <ul class="facts" id="facts"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="svc" id="services">
+  <header class="sec-head">
+    <p class="eyebrow eyebrow--dark"><i class="dia"></i><span data-i18n="nav.services">الخدمات</span></p>
+    <h2 class="h2 rv" data-i18n-html="svc.h2">قائمة الخدمات</h2>
+  </header>
+  <ol class="svc__list" id="svcList"></ol>
+  <p class="svc__note rv" data-i18n="svc.note"></p>
+</section>
+
+<!-- ============ BARBERS ============ -->
+<section class="team" id="barbers">
+  
+  <header class="sec-head sec-head--light">
+    <p class="eyebrow"><i class="dia"></i><span data-i18n="team.eyebrow">الفريق</span></p>
+    <h2 class="h2 rv" data-i18n-html="team.h2">اختر حلاقك</h2>
+    <p class="sec-lead rv" data-i18n="team.lead">كل حلاق له رقمه، وحجزك يوصله مباشرة.</p>
+  </header>
+  <div class="team__grid" id="teamGrid"></div>
+</section>
+
+<!-- ============ COURSE ============ -->
+<section class="course" id="course">
+  <header class="sec-head">
+    <p class="eyebrow eyebrow--dark"><i class="dia"></i><span data-i18n="course.eyebrow">الدورة</span></p>
+    <h2 class="h2 rv" id="courseTitle"></h2>
+    <p class="sec-lead rv" id="courseText"></p>
+  </header>
+  <div class="course__grid">
+    <article class="ticket" data-tilt id="ticket">
+      <div class="ticket__main">
+        <span class="ticket__label" data-i18n="course.fee">قيمة الدورة</span>
+        <div class="ticket__price"><b id="coursePrice">300</b><small id="courseUnit"></small></div>
+        <ul class="ticket__facts" id="courseFacts"></ul>
+        <button class="btn btn--dark" id="courseBtn" type="button"><span data-i18n="course.btn">سجّل بالدورة</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="ticket__stub" aria-hidden="true">
+        <svg class="stub-mark" viewBox="0 64 630 516"><use href="#lg-body"/><use href="#lg-dia"/></svg>
+        <span data-i18n="course.stub">شهادة</span>
+      </div>
+    </article>
+    <div class="timeline" id="timeline" aria-label="مدة الدورة" data-i18n-aria="course.aria"></div>
+  </div>
+</section>
+
+<!-- ============ HOW ============ -->
+<section class="how" id="how">
+  <header class="sec-head sec-head--light">
+    <p class="eyebrow"><i class="dia"></i><span data-i18n="how.eyebrow">الحجز</span></p>
+    <h2 class="h2 rv" data-i18n-html="how.h2">ثلاث خطوات وخلصت</h2>
+  </header>
+  <ol class="how__steps">
+    <li class="how__step"><span class="num">01</span><h3 data-i18n="how.s1t">اختر</h3><p data-i18n="how.s1p">الخدمة والحلاق اللي تحب.</p></li>
+    <li class="how__step"><span class="num">02</span><h3 data-i18n="how.s2t">حدّد</h3><p data-i18n="how.s2p">اليوم والوقت المناسب لك.</p></li>
+    <li class="how__step"><span class="num">03</span><h3 data-i18n="how.s3t">أرسل</h3><p data-i18n="how.s3p">الحجز يكتمل عند وصول رسالتك على واتساب.</p></li>
+  </ol>
+  <div class="how__cta"><button class="btn btn--light" data-open-booking type="button"><span data-i18n="how.cta">ابدأ الحجز</span><svg class="ic"><use href="#i-arrow"/></svg></button></div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="contact">
+  <div class="foot__word" aria-hidden="true"><span id="footMark"></span></div>
+  <div class="foot__grid">
+    <div>
+      <h3 class="foot__h" data-i18n="foot.contact">تواصل مع حلاقك</h3>
+      <ul class="foot__list" id="footBarbers"></ul>
+    </div>
+    <div>
+      <h3 class="foot__h" data-i18n="brand">أثر</h3>
+      <p class="foot__p" id="footInfo"></p>
+      <div class="foot__soc" id="footSoc"></div>
+      <div class="lang foot__lang" role="group" aria-label="اللغة" data-i18n-aria="nav.lang"></div>
+    </div>
+  </div>
+  <p class="foot__copy"><span><span data-i18n="brand">أثر</span> © <span id="year"></span></span><span id="credit"></span></p>
+</footer>
+
+<a class="fab btn btn--light" data-open-booking href="#" role="button"><svg class="ic"><use href="#i-cal"/></svg><span data-i18n="bookNow">احجز الآن</span></a>
+
+<!-- ============ BOOKING (wizard) ============ -->
+<div class="bk" id="bk" role="dialog" aria-modal="true" aria-labelledby="bkTitle" aria-hidden="true">
+  <div class="bk__veil" data-close></div>
+  <div class="bk__panel" data-lenis-prevent>
+    <button class="bk__x" data-close type="button" aria-label="إغلاق" data-i18n-aria="bk.close"><svg class="ic"><use href="#i-close"/></svg></button>
+    <div class="bk__main">
+      <p class="eyebrow"><i class="dia"></i><span id="bkKicker" data-i18n="bk.kicker">احجز موعدك</span></p>
+      <h2 class="bk__title" id="bkTitle">اختر خدمتك</h2>
+      <div class="bk__prog" id="bkProg"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="bk__body" id="bkBody" data-lenis-prevent></div>
+      <div class="bk__nav">
+        <button class="btn btn--ghost btn--sm" id="bkBack" type="button"><svg class="ic"><use href="#i-next"/></svg><span data-i18n="bk.back">رجوع</span></button>
+        <button class="btn btn--light" id="bkNext" type="button"><span>التالي</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <aside class="bk__side">
+      <div class="receipt" id="receipt"></div>
+    </aside>
+  </div>
+</div>
+
+<!-- ============ QUICK FORM (VIP / course) ============ -->
+<div class="bk bk--qf" id="qf" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="bk__veil" data-close></div>
+  <form class="qf__panel" id="qfForm" novalidate data-lenis-prevent>
+    <button class="bk__x" data-close type="button" aria-label="إغلاق" data-i18n-aria="bk.close"><svg class="ic"><use href="#i-close"/></svg></button>
+    <p class="eyebrow"><i class="dia"></i><span id="qfKicker"></span></p>
+    <h2 class="bk__title" id="qfTitle"></h2>
+    <div class="qf__fields" id="qfFields"></div>
+    <p class="qf__note" data-i18n="qf.foot">الطلب يكتمل عند إرسال الرسالة على واتساب.</p>
+    <button class="btn btn--light" type="submit"><svg class="ic"><use href="#i-wa"/></svg><span data-i18n="bk.send">أرسل على واتساب</span></button>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/vendor.js"></script>
+<script src="js/logo.js"></script>
+<script src="js/data.js"></script>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
